@@ -44,7 +44,7 @@ export default function App() {
   const closeModal = useCallback(() => setSelectedProduct(null), []);
 
   const focusCatalogSearch = () => {
-    navigate('/#catalog');
+    navigate('#catalog');
     window.setTimeout(() => {
       searchInputRef.current?.focus({ preventScroll: true });
     }, 500);

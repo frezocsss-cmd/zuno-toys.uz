@@ -64,7 +64,7 @@ export default function Footer() {
               {NAV_LINKS.map((link) => (
                 <li key={link.id}>
                   <Link
-                    to={`/#${link.id}`}
+                    to={`#${link.id}`}
                     className="text-sm font-medium text-cocoa-muted transition-colors hover:text-cocoa-dark"
                   >
                     {link.label}

@@ -75,7 +75,7 @@ export default function Header({
           {NAV_LINKS.map((link) => (
             <Link
               key={link.id}
-              to={`/#${link.id}`}
+              to={`#${link.id}`}
               className={`relative rounded-full px-3.5 py-2 text-[13px] font-semibold transition-colors duration-300 ${
                 isActive(link.id)
                   ? 'text-cocoa'
@@ -217,7 +217,7 @@ export default function Header({
               {NAV_LINKS.map((link) => (
                 <Link
                   key={link.id}
-                  to={`/#${link.id}`}
+                  to={`#${link.id}`}
                   onClick={() => setMobileOpen(false)}
                   className={`flex items-center justify-between rounded-2xl px-4 py-3 text-sm font-bold transition-colors ${
                     isActive(link.id)

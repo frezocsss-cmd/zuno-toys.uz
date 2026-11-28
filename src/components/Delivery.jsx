@@ -43,7 +43,7 @@ export default function Delivery() {
                   </button>
                   <button
                     type="button"
-                    onClick={() => navigate('/#catalog')}
+                    onClick={() => navigate('#catalog')}
                     className="inline-flex items-center gap-2 rounded-full px-4 py-3.5 text-sm font-bold text-cream-soft transition-colors hover:text-white"
                   >
                     Katalog <ArrowRight className="h-4 w-4" />

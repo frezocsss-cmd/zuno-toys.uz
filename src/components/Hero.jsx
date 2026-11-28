@@ -93,10 +93,10 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <Link to="/#catalog" className="btn-primary">
+            <Link to="#catalog" className="btn-primary">
               Katalogni ko‘rish <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link to="/#contact" className="btn-secondary">
+            <Link to="#contact" className="btn-secondary">
               Biz bilan bog‘lanish
             </Link>
           </div>
@@ -128,7 +128,7 @@ export default function Hero() {
             <div className="absolute -inset-2 rotate-3 rounded-[46%_46%_34%_34%/38%_38%_26%_26%] bg-blush-soft" />
             <div className="relative overflow-hidden rounded-[46%_46%_34%_34%/38%_38%_26%_26%] bg-cream-deep shadow-float">
               <img
-                src="/images/hero-teddy.jpg"
+                src="images/hero-teddy.jpg"
                 alt="Katta yumshoq ayiq o‘yinchog‘i"
                 width="1200"
                 height="1800"

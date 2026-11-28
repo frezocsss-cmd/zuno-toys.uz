@@ -14,7 +14,7 @@ export default function CategorySection({ activeCategory, onSelectCategory }) {
 
   const select = (id) => {
     onSelectCategory(id);
-    navigate('/#catalog');
+    navigate('#catalog');
   };
 
   return (

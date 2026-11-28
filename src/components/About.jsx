@@ -14,7 +14,7 @@ export default function About() {
               <div className="absolute -inset-2 rotate-2 rounded-[44%_44%_30%_30%/36%_36%_22%_22%] bg-blush-soft/55" />
               <div className="relative overflow-hidden rounded-[44%_44%_30%_30%/36%_36%_22%_22%] shadow-card">
                 <img
-                  src="/images/about-toys.jpg"
+                  src="images/about-toys.jpg"
                   alt="Yumshoq o‘yinchoq va sovg‘alar"
                   width="900"
                   height="600"
@@ -51,10 +51,10 @@ export default function About() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/#catalog" className="btn-primary">
+              <Link to="#catalog" className="btn-primary">
                 Katalogni ko‘rish <ArrowRight className="h-4 w-4" />
               </Link>
-              <Link to="/#contact" className="btn-secondary">
+              <Link to="#contact" className="btn-secondary">
                 Manzilimiz
               </Link>
             </div>

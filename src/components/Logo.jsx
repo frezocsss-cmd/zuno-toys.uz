@@ -4,7 +4,7 @@ import logo from '../assets/zuno-toys-logo.png';
 export default function Logo({ className = '', imageClassName = '' }) {
   return (
     <Link
-      to="/#home"
+      to="#home"
       className={`group inline-flex shrink-0 items-center rounded-2xl focus-visible:ring-offset-0 ${className}`}
       aria-label="ZUNO TOYS — bosh sahifaga qaytish"
     >
